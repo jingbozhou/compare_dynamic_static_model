@@ -35,11 +35,11 @@ The following datasets and original publications provide the phenotype and genot
 
 | Dataset | Crop | Focal traits in the manuscript | Evaluated trait–environment tasks | Original source |
 | --- | --- | --- | ---: | --- |
-| Rice_3k | Rice | GYPP, TGW, GLWR, HD, PH, GPP, SSR, TN | 104 | Ma et al. (2025), [RiceAtlas study](https://doi.org/10.1016/j.molp.2025.03.007) |
+| Rice_3k | Rice | GYPP, TGW, GLWR, HD, PH, GPP, SSR, TN | 104 | Ma et al. (2025), [Molecular Plant](https://doi.org/10.1016/j.molp.2025.03.007) |
 | Rice_18k | Rice | HD, CL, LA, LW, PN, LL, PL, PH | 24 | Wei et al. (2024), [Science](https://doi.org/10.1126/science.adm8762) |
 | Cowpea_300 | Cowpea | PL, PSC, PStC, PPC, SPC, TSW | 12 | Wu et al. (2024), [Nature Genetics](https://doi.org/10.1038/s41588-024-01722-w) |
 | Soybean_2k | Soybean | PH, VBN, LL, MD, HSW, AGB | 52 | Liu et al. (2020), [Cell](https://doi.org/10.1016/j.cell.2020.05.023); [CropGS-Hub](https://doi.org/10.1093/nar/gkad1062) |
-| Millet_600 | Foxtail millet | TGW, GWPP, PNPP | 16 | He et al. (2024), [Setaria-db](https://doi.org/10.1016/j.molp.2023.12.017) |
+| Millet_600 | Foxtail millet | TGW, GWPP, PNPP | 16 | He et al. (2024), [Molecular Plant](https://doi.org/10.1016/j.molp.2023.12.017) |
 | Barley_600 | Barley | HD, PH | 35 | Yuan et al. (2025), [GigaScience](https://doi.org/10.1093/gigascience/giae121) |
 
 Task counts refer to the focal comparisons reported in Figure 2, not necessarily every trait processed by the scripts. Several scripts also analyze additional traits.
